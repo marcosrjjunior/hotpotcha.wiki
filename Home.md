@@ -1,7 +1,7 @@
 Welcome to the hotpotcha wiki!
 
 #### Record audio
-```
+```js
 import {recordAudio, sleep} from '../../services/recordAudio.js'
 
 recordAudio() {
